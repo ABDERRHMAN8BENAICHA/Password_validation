@@ -18,6 +18,15 @@ def password_validation(password:str)->dict:
     if count_leter_Upper < 1 :
         errors += "password must contain at least one capital letter\n"
         is_valid = False
+    special_letter = "!@#$%^&*()_+-"
+    count_special_letter = 0
+    for chart in password :
+        if chart in special_letter :
+            count_special_letter += 1
+    if count_special_letter < 1 :
+        errors += "password must contain at least one special character\n"
+        is_valid = False
+
     return {
         "is_valid": is_valid,
         "errors":errors
