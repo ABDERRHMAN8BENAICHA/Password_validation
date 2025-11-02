@@ -11,11 +11,11 @@ def password_validation(password:str)->dict:
     if count_number < 2 :
         errors += "The password must contain at least 2 numbers\n"
         is_valid = False
-    count_leter_Upper = 0
+    count_letter_Upper = 0
     for chart in password :
         if chart.isupper():
-            count_leter_Upper += 1
-    if count_leter_Upper < 1 :
+            count_letter_Upper += 1
+    if count_letter_Upper < 1 :
         errors += "password must contain at least one capital letter\n"
         is_valid = False
     special_letter = "!@#$%^&*()_+-"
