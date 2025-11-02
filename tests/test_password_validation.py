@@ -12,5 +12,9 @@ def test_password_validation_false_not_have_numbers():
 def test_password_validation_false_pass_not_have_letter_Upper():
     assert password_validation("aqswdef32rgt") == {"is_valid":False,"errors":"password must contain at least one capital letter\n"}
 
+def test_password_validation_false_pass_not_have_special_letter():
+    assert password_validation("aqswdef32rgt") == {"is_valid":False,"errors":"password must contain at least one special character\n"}
+
+
 def test_password_validation_ture():
     assert password_validation("1asDfgh1") == {"is_valid":True,"errors":""}
