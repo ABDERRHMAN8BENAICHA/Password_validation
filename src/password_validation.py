@@ -5,8 +5,11 @@ def password_validation(password:str)->dict:
     count_letter_Upper = 0
     count_special_letter = 0
 
-    if len(password) < 8 :
-        errors.append("Password must be at least 8 characters\n")
+    def check_length():
+        if len(password) < 8:
+            errors.append("Password must be at least 8 characters\n")
+
+    check_length()
 
     for chart in password :
         if chart.isnumeric():
@@ -23,6 +26,8 @@ def password_validation(password:str)->dict:
             count_special_letter += 1
     if count_special_letter < 1 :
         errors.append("password must contain at least one special character\n")
+
+
 
     return {
         "is_valid": len(errors) == 0,
