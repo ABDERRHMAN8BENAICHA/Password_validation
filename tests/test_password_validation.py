@@ -9,5 +9,8 @@ def test_password_validation_false_pass_must_be_at_2_numbers():
 def test_password_validation_false_not_have_numbers():
     assert password_validation("aqswdefrgt") == {"is_valid":False,"errors":"The password must contain at least 2 numbers\n"}
 
+def test_password_validation_false_pass_not_have_letter_Upper():
+    assert password_validation("aqswdefrgt") == {"is_valid":False,"errors":"password must contain at least one capital letter\n"}
+
 def test_password_validation_ture():
     assert password_validation("1asdfgh1") == {"is_valid":True,"errors":""}
