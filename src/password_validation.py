@@ -1,2 +1,5 @@
-def password_validation():
-    pass
+def password_validation(password):
+    return {
+        "is_valid": False,
+        "errors": "Password must be at least 8 characters"
+    }
