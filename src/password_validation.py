@@ -1,7 +1,5 @@
 def password_validation(password:str)->dict:
     errors = []
-    special_letter = "!@#$%^&*()_+-"
-
 
     def check_length():
         if len(password) < 8:
@@ -24,6 +22,7 @@ def password_validation(password:str)->dict:
             errors.append("password must contain at least one capital letter\n")
 
     def check_special():
+        special_letter = "!@#$%^&*()_+-"
         count_special_letter = 0
         for chart in password:
             if chart in special_letter:
